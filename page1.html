@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Mandiri - Website Resmi</title>
+    <!-- Link ke file CSS eksternal -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="logo pemkot.jpeg" alt="Logo Dusun" class="logo-img" style="height:32px; vertical-align:middle; margin-right:10px;">
+            <h1 style="display:inline; vertical-align:middle;">Dusun SIRIH SEKAPUR</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" onclick="showSection('home')">Beranda</a></li>
+                <li><a href="#" onclick="showSection('profile')">Profil</a></li>
+                <li><a href="#" onclick="showSection('struktur')">Struktur</a></li>
+                <li><a href="#" onclick="showSection('landmark')">Landmark</a></li>
+                <li><a href="#" onclick="showSection('galeri')">Galeri</a></li>
+                <li><a href="#" onclick="showSection('penduduk')">Penduduk</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Beranda -->
+        <section id="home" class="section active">
+            <!-- Hero Section dengan Slider Background -->
+            <div class="hero">
+                <div class="hero-slider">
+                    <div class="hero-slide active" style="background-image: url('pemandangan.jpg')"></div>
+                    <div class="hero-slide" style="background-image: url('upacara 17 agustus.jpg')"></div>
+                    <div class="hero-slide" style="background-image: url('pemandangan2.jpg')"></div>
+                </div>
+                
+                <!-- Slider Indicators -->
+                <div class="slider-indicators">
+                    <span class="indicator active" onclick="goToSlide(0)"></span>
+                    <span class="indicator" onclick="goToSlide(1)"></span>
+                    <span class="indicator" onclick="goToSlide(2)"></span>
+                </div>
+                
+                <!-- Hero Content -->
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Selamat Datang</h1>
+                        <h2 class="hero-subtitle">DESA SIRIH SEKAPUR</h2>
+                        <p class="hero-description">" Desa yang maju, sejahtera, dan berbudaya "</p>
+                        <div class="hero-buttons">
+                            <a href="#" class="btn btn-primary" onclick="showSection('profile')">Jelajahi Desa</a>
+                            <a href="#" class="btn btn-secondary" onclick="showSection('galeri')">Lihat Galeri</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Elements -->
+                <div class="floating-elements">
+                    <div class="floating-icon">🏘️</div>
+                    <div class="floating-icon">🌾</div>
+                    <div class="floating-icon">🌳</div>
+                    <div class="floating-icon">🏛️</div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Section -->
+            <div class="quick-stats">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-number">4.321</div>
+                            <div class="stat-label">Total Penduduk</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🏠</div>
+                            <div class="stat-number">1.157</div>
+                            <div class="stat-label">Kepala Keluarga</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🌍</div>
+                            <div class="stat-number">5.371.687</div>
+                            <div class="stat-label">Ha</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Desa Mandiri</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sambutan Rio Section -->
+            <div class="container">
+                <div class="section-container rio-section">
+                    <div class="section-inner">
+                        <h2 class="section-title">Sambutan Rio</h2>
+                        <div class="rio-content">
+                            <div class="rio-image">
+                                <img src="Gambar WhatsApp 2025-08-15 pukul 10.37.16_96208fc3 .jpg" alt="Rio Desa Sirih Sekapur" class="rio-img">
+                                <div class="rio-badge">
+                                    <span class="rio-title">ANTONI NUZERMAN</span>
+                                    <span class="rio-subtitle">Datuk Rio Dusun Sirih Sekapur </span>
+                                </div>
+                            </div>
+                            <div class="rio-text">
+                                <div class="rio-quote">
+                                    <span class="quote-mark">"</span>
+                                </div>
+                                <p class="rio-message">
+                                    Assalam'mualaikum,<br><br>
+                                    Selamat datang di website resmi Dusun Sirih Sekapur. Sebagai Rio, saya mengucapkan terima kasih kepada seluruh masyarakat yang telah mendukung pembangunan desa ini.<br><br>
+                                    Dusun Sirih Sekapur telah mengalami kemajuan yang signifikan dalam berbagai aspek pembangunan. Mulai dari infrastruktur, ekonomi, sosial, hingga pemberdayaan masyarakat. Semua ini tidak lepas dari kerja keras dan gotong royong seluruh warga desa.<br><br>
+                                    Melalui website ini, kami berharap dapat memberikan informasi yang akurat dan terupdate kepada masyarakat luas tentang perkembangan Dusun Sirih Sekapur. Kami juga membuka diri untuk saran dan kritik yang membangun demi kemajuan desa tercinta ini.<br><br>
+                                    Mari kita jaga dan tingkatkan bersama-sama kualitas hidup masyarakat Dusun Sirih Sekapur menuju desa yang lebih maju, sejahtera, dan berbudaya.
+                                </p>
+                                <div class="rio-signature">
+                                    <p class="signature-text">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+                                    <p class="signature-name">ANTONI NUZERMAN</p>
+                                    <p class="signature-position">Rio Dusun Sirih Sekapur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sejarah Section yang Dipercantik -->
+            <div class="container">
+                <div class="section-container history-section">
+                    <div class="section-inner">
+                        <h2 class="section-title">Sejarah Desa</h2>
+                        <div class="history-content">
+                            <div class="history-text">
+                                <p class="history-paragraph">
+                                    <i>Dusun Sirih Sekapur adalah salah satu dusun (desa) di wilayah Kecamatan Jujuhan, Kabupaten Bungo, Provinsi Jambi. Dusun ini merupakan dusun yang berbatasan langsung dengan Kabupaten Dharmasraya, Provinsi Sumatera Barat. Dan di Dusun Sirih Sekapur ini juga berdiri pabrik pengolahan karet terbesar di Provinsi Jambi yaitu PT Djambi Waras.</i>
+                                </p>
+                                
+                                <h3 class="history-subtitle">Asal Usul Nama Dusun</h3>
+                                <p class="history-paragraph">
+                                    <i>Dusun Sirih Sekapur memiliki sejarah tersendiri mengenai asal usul nama dusun mereka. Alkisah, pada suatu hari ada sepasang kekasih sedang memadu kasih dibawah tebing di tepi Sungai Batang Jujuhan. Pasangan bujang gadis ini konon telah lama menjalin sebagai pasangan kekasih. Sang gadis punya kebiasaan yang unik yaitu hoby makan sirih. Oleh karena itu, pada waktu mereka sedang berduaan dibawah tebing sang bujang meminta kepada sang gadis untuk dibuatkan sirih untuknya. Setelah selesai mengolah sirih, kapur, pinang dan segala bahan lain untuk dijadikan sekapur sirih untuk sang bujang, tiba tiba tebing diatas mereka runtuh dan menimpa mereka berdua, akhirnya merekapun tewas dan terkubur direruntuhan tebing tersebut. Oleh karena kejadian tersebut masyarakat setempat sepakat untuk menamakan daerah tersebut Sirih Sekapur.</i>
+                                </p>
+                                
+                                <h3 class="history-subtitle">Kehidupan Masyarakat</h3>
+                                <p class="history-paragraph">
+                                    <i>Sama seperti masyarakat lain di Kabupaten Bungo, masyarakat Dusun Sirih Sekapur mayoritas hidup sebagai petani. Karet merupakan komoditi utama yang dihasilkan dari dusun ini. Dalam kehidupan sehari-hari masyarakat Sirih Sekapur juga dikenal sebagai masyarakat yang religius. Biasanya setiap malam jum'at juga diadakan yasinan di Masjid. Selain itu peran alim ulama' juga berperan besar dalam kehidupan masyarakat Sirih Sekapur.</i>
+                                </p>
+                            </div>
+                            <div class="history-image">
+                                <img src="Gambar WhatsApp 2025-08-15 pukul 10.37.16_96208fc3 .jpg" alt="Gambar Desa" class="history-img">
+                                <div class="image-overlay">
+                                    <span class="overlay-text">Dusun Sirih Sekapur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+            <!-- ...existing code... -->
+            <!-- Section Potensi Desa -->
+            <section id="potensi-desa" class="potensi-section">
+                <div class="potensi-bg">
+                    <div class="container">
+                        <div class="potensi-content">
+                            <h2 class="section-title">Potensi Desa</h2>
+                            <p class="potensi-desc">
+                                Dusun Sirih Sekapur memiliki beragam potensi unggulan di bidang pertanian, perkebunan, peternakan, dan pariwisata. Karet sebagai komoditas utama, sawah yang subur, serta lokasi strategis di perbatasan provinsi menjadikan desa ini berkembang pesat. Selain itu, kekayaan budaya dan tradisi lokal menjadi daya tarik tersendiri bagi wisatawan.
+                            </p>
+                            <div class="potensi-list">
+                                <div class="potensi-item">🌱 Perkebunan Karet & Sawit</div>
+                                <div class="potensi-item">🐟 Perikanan Air Tawar</div>
+                                <div class="potensi-item">🐄 sektor peternakan </div>
+                                <div class="potensi-item">🌳 Wisata Alam & Hutan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+<!-- ...existing code... -->
+            <!-- Section: APBD Dusun 2025 -->
+<section id="apbd-dusun-2025" style="padding: 40px 0; background-color: #f9f9f9;">
+  <div class="container">
+    <h2 style="text-align: center; color: #2c3e50;">APBD Dusun 2025</h2>
+    <p style="text-align: center; max-width: 700px; margin: 20px auto; color: #555;">
+      Anggaran Pendapatan dan Belanja Dusun (APBD) tahun 2025 merupakan komitmen pemerintah dusun dalam mewujudkan transparansi dan akuntabilitas pengelolaan keuangan. APBD Dusun 2025 difokuskan pada pembangunan infrastruktur, peningkatan kesejahteraan masyarakat, serta penguatan sektor pendidikan dan kesehatan.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 30px;">
+      <div style="background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 24px; width: 280px;">
+        <h3 style="color: #2980b9;">Pendapatan</h3>
+        <ul style="color: #555;">
+           <li>Pendapatan Asli Dusun (PADUSUN)</li>
+          <li>Bagi Hasil Pajak Kabupaten/Kota,Retribusi Kabupaten/Kota</li>
+          <li>Alokasi Dana Dusun (ADD)</li>
+           <li>Dana Desa APBN</li>
+            <li>Bantuan Keuangan Provinsi</li>
+             <li>GDM</li>
+              <li>Sumbangan Pihak Ketiga</li>
+        </ul>
+      </div>
+      <div style="background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 24px; width: 280px;">
+        <h3 style="color: #27ae60;">Belanja</h3>
+        <ul style="color: #555;">
+          <li>Pendapatan Asli Dusun </li>
+          <li>Peningkatan Kesejahteraan</li>
+          <li>Program Pendidikan & Kesehatan</li>
+        </ul>
+      </div>
+    </div>
+    <p style="text-align: center; margin-top: 30px; color: #888;">
+      Untuk informasi detail APBD Dusun 2025, silakan kunjungi halaman <a href="/apbd-2025.html" style="color: #2980b9;">APBD Dusun</a>.
+    </p>
+  </div>
+</section>
+            <!-- Berita Section yang Dipercantik -->
+            <div class="container">
+                <div class="section-container news-section">
+                    <div class="section-inner">
+                        <h2 class="section-title">Berita Terkini</h2>
+                        <div class="news-grid">
+                            <div class="news-card featured">
+                                <div class="news-image">
+                                    <img src="Dusun-Sirih-Sekapur-menebar-sebanyak-3000-ekor-benih-ikan.jpg" alt="Tebar Benih Ikan">
+                                    <div class="news-badge">Terbaru</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Dusun Sekapur Bungo Tebar 3.000 Benih Ikan di Lubuk Larangan, Dukung Ketahanan Pangan </h3>
+                                    <p class="news-excerpt">Program ketahanan pangan desa melalui penebaran benih ikan di lubuk larangan untuk meningkatkan kesejahteraan masyarakat.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 15 mei 2025</span>
+                                        <span class="news-category">🌾 Pertanian</span>
+                                    </div>
+                                <a href="https://jambi.tribunnews.com/2025/05/15/dusun-sirih-sekapur-bungo-tebar-3000-benih-ikan-di-lubuk-larangan-dukung-ketahanan-pangan" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                                </div>
+                            </div>
+                            
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <img src="berita 5.jpg" alt="Bantuan Sembako">
+                                    <div class="news-badge">Bantuan</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Pemdus Sirih Sekapur Berikan Sembako Kepada 1100 Kepala Keluarga</h3>
+                                    <p class="news-excerpt">Program bantuan sosial berupa sembako untuk meringankan beban ekonomi keluarga di masa pandemi.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 10 Juni 2025</span>
+                                        <span class="news-category">🤝 Sosial</span>
+                                    </div>
+                                    <a href="https://bungonews.net/2025/06/10/pemdus-sirih-sekapur-berikan-sembako-kepada-1100-kepala-keluarga/" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                            </div>
+                            
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <img src="1728889573384.jpg" alt="MusrenbangDus">
+                                    <div class="news-badge">Pembangunan</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Sirih Sekapur Sukses Laksanakan MusrenbangDus TA 2025</h3>
+                                    <p class="news-excerpt">Musyawarah perencanaan pembangunan desa tahun 2025 berhasil dilaksanakan dengan partisipasi aktif masyarakat.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 14 Oktober 2024</span>
+                                        <span class="news-category">🏗️ Pembangunan</span>
+                                    </div>
+                                    <a href="https://globalberita.id/2024/10/14/dusun-sirih-sekapur-sukses-laksanakan-musrenbangdus-ta-2025/#google_vignette" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                            </div>
+                            
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <img src="berita 3.jpg" alt="Perbaikan Jalan">
+                                    <div class="news-badge">Infrastruktur</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Penghubung Sirih Sekapur dan Ujung Tanjung Diperbaiki, Terima Kasih Bang Jon</h3>
+                                    <p class="news-excerpt">Jalan penghubung antar desa berhasil diperbaiki untuk meningkatkan aksesibilitas dan konektivitas wilayah.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 12 Juni 2025</span>
+                                        <span class="news-category">🛣️ Infrastruktur</span>
+                                    </div>
+                                    <a href="https://bungonews.net/2025/06/10/pemdus-sirih-sekapur-berikan-sembako-kepada-1100-kepala-keluarga/" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                            </div>
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <img src="beritajalan longsor.jpg" alt="Perbaikan Jalan">
+                                    <div class="news-badge">Infrastruktur</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Jalan Longsor di Dusun Sirih Sekapur Kabupaten Bungo Dipastikan Dapat Dilewati Kendaraan Dalam 3 Hari Kedepan</h3>
+                                    <p class="news-excerpt">Jalan di Dusun Sirih Sekapur Kecamatan Jujuhan Kabupaten Bungo mengalami longsor akibat hujan deras yang mengguyur Wilayah tersebut. Longsor ini menyebabkan terputusnya akses Jalan Lintas Sumatera Jambi-Sumbar yang mengakibatkan kemacetan panjang dari kedua arah..</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 4 maret 2025</span>
+                                        <span class="news-category">🛣️ Infrastruktur</span>
+                                    </div>
+                                <a href="https://daerah.tvrinews.com/berita/tx2yalt-jalan-longsor-di-dusun-sirih-sekapur-kabupaten-bungo-dipastikan-dapat-dilewati-kendaraan-dalam-3-hari-kedepan" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                            </div>
+                            
+                            <div class="news-card">
+                                <div class="news-image">
+                                    <img src="berita 4.jpg" alt="Perbaikan Jalan Jujuhan">
+                                    <div class="news-badge">Infrastruktur</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3 class="news-title">Jalan di Jujuhan Mulai diperbaiki, Warga Sikapur Sirih Ucapkan Terimakasih Kepada Jumiwan Aguza</h3>
+                                    <p class="news-excerpt">Program perbaikan jalan di wilayah Jujuhan memberikan dampak positif bagi mobilitas warga desa.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">📅 3 Januari 2025</span>
+                                        <span class="news-category">🛣️ Infrastruktur</span>
+                                    </div>
+                                    <a href="https://delikjambi.com/detailpost/jalan-di-jujuhan-mulai-diperbaiki-warga-sikapur-sirih-ucapkan-terimakasih-kepada-jumiwan-aguza/" class="news-link" style="color:#2980b9; text-decoration:underline; display:inline-block; margin-top:8px;">Selengkapnya</a>
+                                </div>
+                    </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lokasi Section -->
+            <section id="lokasi" class="location-section">
+                <div class="container">
+                    <div class="section-container">
+                        <div class="section-inner">
+<h2 class="section-title">Lokasi Desa Sirih Sekapur</h2>
+<div class="map-container">
+    <iframe
+    src="https://maps.google.com/maps?q=sirih+sekapur+jujuhan+jambi&t=&z=14&ie=UTF8&iwloc=&output=embed"
+    width="100%"
+    height="100%"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+</section>
+
+        <!-- Section Profil Desa -->
+        <section id="profile" class="section">
+            <div class="container">
+                <h2 class="section-title">Profil Desa</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>📍 Lokasi</h3>
+                        <p><strong>Alamat:</strong> Dusun Sirih Sekapur,Kecamatan Jujuhan<br>
+                        <strong>Kode Pos:</strong> 37256
+                        <br>
+                        <strong>Luas Wilayah:</strong>5.371.689 Ha<br>
+                        <strong>Ketinggian:</strong> 167 mdpl</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌍 Geografis</h3>
+                        <p><strong>Batas Utara:</strong> Dusun Siskaper,Sungai Rumbai<br>
+                        <strong>Batas Selatan:</strong> Dusun Rantau Ikil<br>
+                        <strong>Batas Barat:</strong> Dusun Rantau Panjang<br>
+                        <strong>Batas Timur:</strong> Dusun Ujung Tanjung Block B</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏢 Visi & Misi</h3>
+                        <p><strong>Visi:</strong> Terwujudnya Dusun Sirih Sekapur Sebagai Dusun Yang mandiri,Aman,Amanah,Bersatu,Dalam Mensejahterakan Masyarakat" <br><br>
+                        <strong>Misi:</strong>1.Melanjutkan Program-program yang telah dilaksanakan oleh pemerintaha Dusun Sirih Sekapur periode lalu,Sebagaimana tercantum dalam dokumen RPJM DUS Sirih Sekapur</p>
+                        <strong>Misi:</strong>2.Pemekaran Dusun Sirih Sekapur,sesuai Aturan yang berlaku</p>
+                        <strong>Misi:</strong>3.Reformasi birokrasi yang mengacu pada sumber daya manusia yang berkualitas yang bersumber daya manusia dan punya kemauan dalam membangun Dusun</p>
+                        <strong>Misi:</strong>4.Manajemen Sistem Kinerja Dusun dengan Skil dan Kemampuan yang memadai</p>
+                        <strong>Misi:</strong>5.Peningkatan Kesejahteraan perangkat dan Masyarakat Dusun Sirih Sekapur</p>
+                        <strong>Misi:</strong>6.Peningkatan pelayanan masyarakat(public) Secara umum dan menyeluruh</p>
+                        <strong>Misi:</strong>7.penyiapan rencana Pembangunan strategis 6 Tahun Kedepan Dusun sirih Sekapur</p>
+                        <strong>Misi:</strong>8.Pemeratan Pembangunan dan Hak-Hak Masyarakat Sirih Sekapur</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Struktur Organisasi -->
+        <section id="struktur" class="section">
+            <div class="container">
+                <h2 class="section-title">Struktur Organisasi</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3><img src="White and Blue Modern Organizational Structure Graph (1).png"></h3>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Landmark -->
+        <section id="landmark" class="section">
+            <div class="container">
+                <h2 class="section-title">Landmark Desa</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>🕌 Masjid Asy-Suhada</h3>
+                        <p>Masjid indah bergaya arsitektur Jawa dengan kapasitas 500 jamaah. Menjadi pusat kegiatan keagamaan dan sosial masyarakat.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏛️ kantor rio</h3>
+                        <p>Gedung pemerintahan desa yang modern, dilengkapi dengan fasilitas pelayanan publik yang lengkap dan nyaman.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌊 jembatan gantung</h3>
+                        <p>jembatan yang menjadi media akses masyarakat bekerja .</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌳 Hutan Wisata (bukit)</h3>
+                        <p>Area hutan konservasi dengan track hiking dan spot camping yang populer di kalangan wisatawan lokal.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Lapangan olahraga</h3>
+                        <p>Tempat dimana masyarakat berolahraga dan menjadi ajang pertemuan antar masyarakat dan berkompetisi.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏫 SDN/TK/PONDOK PESANTREN/MTS/SMA</h3>
+                        <p>Sekolah dan lembaga pengajar dalam dusun sirih sekapur dari SD,MTS dan SMA dan fasilitas lengkap dan tenaga pengajar yang terampil,bertujuan memajukan dan mencerdaskan bangsa.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏪 Pasar Tradisional</h3>
+                        <p>Pasar tradisional yang ramai, menjadi pusat aktivitas ekonomi dan interaksi sosial warga.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Galeri -->
+        <!-- ...existing code... -->
+<section id="galeri" class="section">
+    <div class="container">
+        <h2 class="section-title">Galeri Desa</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openGalleryModal('Pemandangan')">
+                <img src="pemandangan.jpg" alt="Pemandangan ">
+                <span>Pemandangan bukit</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('Pemandangan')">
+                <img src="pemandangan2.jpg" alt="Pemandangan ">
+                <span>Pemandangan</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('Balai Desa')">
+                <img src="kantor rio.jpg" alt="Balai Desa">
+                <span>🏛️ Balai Desa</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('masjid')">
+                <img src="masjid.jpg" alt="masjid">
+                <span>🕌 Masjid</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('Bendungan')">
+                <img src="jembatan.jpg" alt="jembatan">
+                <span>🌊 jembatan</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('ACARA 17 AGUSTUS')">
+                <img src="UPACARA DATUK RIO 2.jpg" alt="ACARA">
+                <span>UPACARA 17 AGUSTUS</span>
+            </div>
+            <div class="gallery-item" onclick="openGalleryModal('ACARA 17 AGUSTUS')">
+                <img src="UPACARA DATUK RIO DAN CAMAT.jpg" alt="ACARA">
+                <span>UPACARA 17 AGUSTUS</span>
+            <!-- Tambahkan foto lain sesuai kebutuhan -->
+        </div>
+    </div>
+</section>
+<!-- ...existing code... -->
+                
+
+
+        <!-- Section Data Penduduk -->
+        <section id="penduduk" class="section">
+            <div class="container">
+                <h2 class="section-title">Data Penduduk</h2>
+                <div class="stats" style="margin-bottom: 3rem;">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3 id="male-count">1.934</h3>
+                            <p>Laki-laki</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 id="female-count">2.451</h3>
+                            <p>Perempuan</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1.157</h3>
+                            <p>Kepala Keluarga</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>3.8</h3>
+                            <p>Rata-rata per KK</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid">
+                    <div class="card">
+                        <h3>👶 Usia 0-17 Tahun</h3>
+                        <p><strong>1.421(35%)</strong><br>
+                        Anak-anak dan remaja yang masih dalam usia sekolah</p>
+                    </div>
+                    <div class="card">
+                        <h3>💪 Usia 18-60 Tahun</h3>
+                        <p><strong>2.415 (60%)</strong><br>
+                        Penduduk usia produktif yang aktif bekerja</p>
+                    </div>
+                    <div class="card">
+                        <h3>👴 Usia 60+ Tahun</h3>
+                        <p><strong>221 orang (5%)</strong><br>
+                        Lansia yang menjadi sumber kebijaksanaan desa</p>
+                    </div>
+                    <div class="card">
+                        <h3>🎓 Tingkat Pendidikan</h3>
+                        <p>SD: 45% | SMP: 30% | SMA: 20% | Perguruan Tinggi: 10%</p>
+                    </div>
+                    <div class="card">
+                        <h3>💼 Mata Pencaharian</h3>
+                        <p>Petani: 65% | Pedagang: 20% | PNS: 10% | Lainnya: 5%</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏠 Kepemilikan Rumah</h3>
+                        <p>Rumah Sendiri: 85% | Kontrak: 10% | Menumpang: 5%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>📍 Jl. Lorong kantor Rio</p>
+                    <p>📞 082171513831(sandi)</p>
+                    <p>📞 082275988113(putri)</p>
+                    <p>@isandigabe(instagram)</p>
+                    <p>@putripurmanasari(instagram)</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Jam Pelayanan</h3>
+                    <p>Senin - Jumat: 08:00 - 16:00</p>
+                    <p>Sabtu: 08:00 - 12:00</p>
+                    <p>Minggu: Libur</p>
+                </div>
+            </div>
+            <p>&copy; 2025 Dusun sirih sekapur. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Modal untuk Galeri -->
+    <div id="galleryModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); padding: 50px;">
+        <div style="background: white; padding: 2rem; border-radius: 10px; max-width: 600px; margin: 0 auto; text-align: center;">
+            <h3 id="galleryTitle" style="color: #2c5aa0; margin-bottom: 1rem;"></h3>
+            <p>Gambar akan ditampilkan di sini dalam implementasi sesungguhnya.</p>
+            <button onclick="closeGalleryModal()" style="background: #2c5aa0; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin-top: 1rem; cursor: pointer;">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Modal untuk Berita -->
+    <div id="newsModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); padding: 50px;">
+        <div style="background: white; padding: 2rem; border-radius: 10px; max-width: 800px; margin: 0 auto;">
+            <h3 id="newsTitle" style="color: #2c5aa0; margin-bottom: 1rem;"></h3>
+            <p id="newsDate" style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;"></p>
+            <p id="newsContent"></p>
+            <button onclick="closeNewsModal()" style="background: #2c5aa0; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin-top: 2rem; cursor: pointer;">Tutup</button>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk menampilkan section yang dipilih
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Close mobile menu if open
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Update active nav link
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            navLinks.forEach(link => {
+                link.style.fontWeight = '500';
+            });
+            
+            // Find and highlight active link
+            const activeLink = document.querySelector(`[onclick="showSection('${sectionId}')"]`);
+            if (activeLink) {
+                activeLink.style.fontWeight = 'bold';
+            }
+        }
+
+        // Fungsi untuk toggle mobile menu
+        function toggleMenu() {
+            const navMenu = document.querySelector('.nav-menu');
+            const hamburger = document.querySelector('.hamburger');
+            
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        }
+
+        // Fungsi untuk slider background hero
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const indicators = document.querySelectorAll('.indicator');
+        
+        function goToSlide(slideIndex) {
+            // Remove active class from current slide and indicator
+            slides[currentSlide].classList.remove('active');
+            indicators[currentSlide].classList.remove('active');
+            
+            // Update current slide
+            currentSlide = slideIndex;
+            
+            // Add active class to new slide and indicator
+            slides[currentSlide].classList.add('active');
+            indicators[currentSlide].classList.add('active');
+        }
+        
+        function nextSlide() {
+            const nextIndex = (currentSlide + 1) % slides.length;
+            goToSlide(nextIndex);
+        }
+        
+        // Auto-slide setiap 5 detik
+        setInterval(nextSlide, 5000);
+
+        // Fungsi untuk membuka modal galeri
+        function openGalleryModal(title) {
+            document.getElementById('galleryTitle').textContent = title;
+            document.getElementById('galleryModal').style.display = 'flex';
+            document.getElementById('galleryModal').style.alignItems = 'center';
+        }
+
+        // Fungsi untuk menutup modal galeri
+        function closeGalleryModal() {
+            document.getElementById('galleryModal').style.display = 'none';
+        }
+
+        // Fungsi untuk membuka modal berita
+        function openNewsModal(title, date, content) {
+            document.getElementById('newsTitle').textContent = title;
+            document.getElementById('newsDate').textContent = date;
+            document.getElementById('newsContent').textContent = content;
+            document.getElementById('newsModal').style.display = 'flex';
+            document.getElementById('newsModal').style.alignItems = 'center';
+        }
+
+        // Fungsi untuk menutup modal berita
+        function closeNewsModal() {
+            document.getElementById('newsModal').style.display = 'none';
+        }
+
+        // Event listener untuk menutup modal ketika mengklik di luar konten
+        window.onclick = function(event) {
+            const galleryModal = document.getElementById('galleryModal');
+            const newsModal = document.getElementById('newsModal');
+            
+            if (event.target === galleryModal) {
+                closeGalleryModal();
+            }
+            if (event.target === newsModal) {
+                closeNewsModal();
+            }
+        }
+
+        // Event listener untuk keyboard (ESC untuk menutup modal)
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeGalleryModal();
+                closeNewsModal();
+            }
+        });
+
+        // Fungsi untuk animasi counter di section penduduk
+        function animateCounter(elementId, targetValue, duration = 2000) {
+            const element = document.getElementById(elementId);
+            if (!element) return;
+            
+            const startValue = 0;
+            const increment = targetValue / (duration / 16); // 60 FPS
+            let currentValue = startValue;
+            
+            const timer = setInterval(() => {
+                currentValue += increment;
+                if (currentValue >= targetValue) {
+                    element.textContent = targetValue.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(currentValue).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Intersection Observer untuk animasi saat scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    
+                    // Animate counters when penduduk section is visible
+                    if (entry.target.id === 'penduduk') {
+                        animateCounter('male-count', 1235);
+                        animateCounter('female-count', 1215);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+            
+            // Observe penduduk section for counter animation
+            const pendudukSection = document.getElementById('penduduk');
+            if (pendudukSection) {
+                observer.observe(pendudukSection);
+            }
+        });
+
+        // Auto-update jam pada footer (optional)
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('id-ID');
+            const dateString = now.toLocaleDateString('id-ID', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            
+            // Dapat ditambahkan elemen untuk menampilkan waktu real-time jika diperlukan
+        }
+
+        // Jalankan update waktu setiap detik
+        setInterval(updateTime, 1000);
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set active nav item for home
+            showSection('home');
+            updateTime();
+        });
+    </script>
+</body>
+</html>
